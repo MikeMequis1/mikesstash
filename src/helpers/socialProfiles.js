@@ -13,7 +13,6 @@
  *   - { kind: "steam", url }    Steam community XML profile (avatarFull)
  *   - { kind: "gog", url }      GOG profile page (scrape the avatar CDN URL)
  *   - { kind: "exophase", url } Exophase profile page (og:image)
- *   - { kind: "bluesky", url }  Bluesky public getProfile API (avatar)
  *   - null                      not fetchable; the avatar is supplied manually
  *
  * `icon` is a Simple Icons slug (rendered from /img/social/icons/<slug>.svg).
@@ -143,24 +142,6 @@ const PROFILES = [
       en: "MikeMequis1 on GitHub",
     },
     source: { kind: "direct", url: "https://github.com/MikeMequis1.png" },
-  },
-  {
-    id: "bluesky",
-    group: "socials",
-    name: { pt: "Bluesky", en: "Bluesky" },
-    url: "https://bsky.app/profile/mikemequis1.bsky.social",
-    avatar: "/img/social/avatars/bluesky.jpg",
-    icon: "bluesky",
-    monogram: null,
-    color: "#0285FF",
-    label: {
-      pt: "Perfil de MikeMequis1 no Bluesky",
-      en: "MikeMequis1 on Bluesky",
-    },
-    source: {
-      kind: "bluesky",
-      url: "https://public.api.bsky.app/xrpc/app.bsky.actor.getProfile?actor=mikemequis1.bsky.social",
-    },
   },
   {
     id: "lastfm",

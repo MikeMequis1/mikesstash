@@ -18,7 +18,6 @@
  *     rendition (the largest the CDN serves for this pattern).
  *   - Exophase: the profile page returns 403 unless a browser-like
  *     User-Agent/Accept header is sent, and the avatar lives in the og:image.
- *   - Bluesky: the public getProfile API returns the avatar CDN URL (no auth).
  *   - Simple Icons SVGs ship with a hard-coded `fill`; we normalize it to
  *     `currentColor` so the component can color them via CSS.
  */
@@ -42,7 +41,7 @@ const BROWSER_UA =
 
 const force = process.argv.includes("--force");
 // Optional positional args restrict the run to specific profile ids, e.g.
-//   npm run fetch-social-assets -- bluesky
+//   npm run fetch-social-assets -- steam
 // so refreshing one platform never clobbers manually improved avatars.
 const only = process.argv.slice(2).filter((a) => !a.startsWith("--"));
 
@@ -118,14 +117,6 @@ async function resolveAvatarUrl(source) {
         html.match(/<meta name="twitter:image" content="([^"]+)"/);
       if (!match) throw new Error("Exophase og:image not found");
       return match[1];
-    }
-    case "bluesky": {
-      const json = JSON.parse(
-        await fetchText(source.url, { Accept: "application/json" })
-      );
-      if (!json.avatar) throw new Error("avatar not found in Bluesky profile");
-      // The CDN defaults to WebP; @jpeg keeps the .jpg filename truthful.
-      return `${json.avatar}@jpeg`;
     }
     default:
       throw new Error(`Unknown source kind: ${source.kind}`);

@@ -27,7 +27,6 @@ const EXPECTED_URLS = [
   "https://www.gog.com/u/MikeMequis1",
   "https://retroachievements.org/user/MikeMequis1",
   "https://www.last.fm/pt/user/Hales600",
-  "https://bsky.app/profile/mikemequis1.bsky.social",
   "https://www.linkedin.com/in/marcelo-m-medeiros/",
 ];
 
@@ -36,8 +35,8 @@ function renderCoins(options = {}) {
 }
 
 describe("socialProfiles data", () => {
-  it("contains exactly the ten locked profiles", () => {
-    expect(PROFILES).toHaveLength(10);
+  it("contains exactly the nine locked profiles", () => {
+    expect(PROFILES).toHaveLength(9);
     expect([...PROFILES].map((p) => p.url).sort()).toEqual(
       [...EXPECTED_URLS].sort()
     );
@@ -67,14 +66,14 @@ describe("renderSocialCoins", () => {
     expect(html).toContain('data-lang="en">Socials<');
   });
 
-  it("renders all ten coins with external profile links", () => {
+  it("renders all nine coins with external profile links", () => {
     const html = renderCoins();
-    expect((html.match(/class="social-coin"/g) || []).length).toBe(10);
+    expect((html.match(/class="social-coin"/g) || []).length).toBe(9);
     for (const url of EXPECTED_URLS) {
       expect(html).toContain(`href="${url}"`);
     }
-    expect((html.match(/rel="noopener noreferrer"/g) || []).length).toBe(10);
-    expect((html.match(/target="_blank"/g) || []).length).toBe(10);
+    expect((html.match(/rel="noopener noreferrer"/g) || []).length).toBe(9);
+    expect((html.match(/target="_blank"/g) || []).length).toBe(9);
   });
 
   it("uses local avatar paths and never external image URLs", () => {
@@ -97,7 +96,6 @@ describe("renderSocialCoins", () => {
       "gogdotcom",
       "retroachievements",
       "lastdotfm",
-      "bluesky",
     ]) {
       expect(html).toContain(`/img/social/icons/${slug}.svg`);
     }
@@ -121,19 +119,18 @@ describe("renderSocialCoins", () => {
   it("exposes a platform tooltip for hover/focus", () => {
     const html = renderCoins();
     expect(html).toContain('data-tooltip="GitHub"');
-    expect(html).toContain('data-tooltip-en="Bluesky"');
-    expect((html.match(/data-tooltip="/g) || []).length).toBe(10);
+    expect((html.match(/data-tooltip="/g) || []).length).toBe(9);
   });
 
   it("includes a coin edge element for 3D thickness", () => {
     const html = renderCoins();
-    expect((html.match(/class="social-coin__edge"/g) || []).length).toBe(10);
+    expect((html.match(/class="social-coin__edge"/g) || []).length).toBe(9);
   });
 
   it("falls back to a monogram front when an avatar file is missing", () => {
     const html = renderCoins({ avatarExists: () => false });
     expect(html).not.toContain("social-coin__img");
-    expect((html.match(/social-coin__face--placeholder/g) || []).length).toBe(10);
+    expect((html.match(/social-coin__face--placeholder/g) || []).length).toBe(9);
   });
 });
 
