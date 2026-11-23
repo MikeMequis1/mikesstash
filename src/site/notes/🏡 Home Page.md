@@ -53,7 +53,6 @@
 
 [[🎨 Drawings & Life Logs\|🎨 Drawings & Life Logs]]
 [[🐱 Asher\|🐱 Asher]]
-[[🗓️ Stick2Planner\|🗓️ Stick2Planner]]
 [[🌌 Web Haven\|🌌 Web Haven]]
 [[☕︎ Other Projects & Tutorials\|☕︎ Other Projects & Tutorials]]
 [[🎧 Playlists\|🎧 Playlists]]
