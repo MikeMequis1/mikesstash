@@ -13,26 +13,23 @@
 > **Janeiro de 2025 — Setembro de 2026**  
 > São Bernardo do Campo, São Paulo
 
+Atuação no desenvolvimento e manutenção de **aplicações .NET** para gestão de exames e fluxos de trabalho em ambientes médicos, participando tanto da construção de **interfaces** quanto da implementação de **funcionalidades** e **processos de negócio**.
+
 **Principais atividades:**
 
-- Desenvolvimento de funcionalidades de front-end e back-end utilizando **C#** e **XAML**;
+- Desenvolvimento e manutenção de aplicações desktop utilizando **C#, .NET, WPF e XAML**, com arquitetura **MVVM** e **Prism**;
     
-- Desenvolvimento e manutenção de aplicações utilizando **.NET, ASP.NET, WPF, MVVM, Prism e Entity Framework**;
+- Implementação de interfaces para **visualização e gerenciamento de laudos médicos e exames radiológico**s, incluindo integração com recursos de visualização de imagens;
     
-- Análise de requisitos e implementação de novas funcionalidades;
+- Desenvolvimento de funcionalidades voltadas à **automação de processos, distribuição de exames e gerenciamento de filas de trabalho**;
     
-- Correção de problemas e manutenção evolutiva;
+- Implementação de **regras de negócio e configurações operacionais adaptáveis** às necessidades de diferentes unidades médicas;
     
-- Integração entre sistemas;
+- Utilização de **Entity Framework e SQL** para persistência e manipulação de dados;
     
-- Utilização de **Git** para controle de versão e organização de releases;
+- Análise de requisitos, correção de problemas, manutenção evolutiva e documentação técnica;
     
-- Aplicação de boas práticas de arquitetura e engenharia de software;
-    
-- Participação em melhorias de qualidade, desempenho e usabilidade das aplicações;
-    
-- Produção e manutenção de documentação técnica.
-    
+- Utilização de **Git** para controle de versão e organização de releases.
 
 ---
 
@@ -137,20 +134,41 @@ O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods*
 - Git e GitHub.
     
 
+### [Stick2Planner](https://github.com/MikeMequis1/Stick2Planner)
+
+> **Outubro de 2026 — Presente**
+
+Planner visual multiplataforma com **Flutter e Dart**, projetado para organizar tarefas, eventos, compromissos e anotações em uma **interface interativa** baseada em post-its. Utiliza **SQLite** e **Drift** para persistência local, com foco em **funcionamento offline**.
+
+O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2server), serviço complementar desenvolvido em Dart para viabilizar a **sincronização de dados** entre dispositivos.
+
+**Tecnologias e conceitos:**
+
+- Flutter e Dart;
+    
+- SQLite e Drift;
+    
+- Desenvolvimento multiplataforma;
+    
+- Arquitetura offline-first;
+    
+- Persistência local;
+    
+- Comunicação cliente-servidor.
+
 ---
 
-## [📜 Certificações](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/)
+| [📜 Certificações](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/) |
+| ------------------------------------------------------------------------------------------ |
+| C# — Aplicando Princípios SOLID na Prática                                                 |
+| Master Electron: Desktop Apps with HTML, JavaScript & CSS                                  |
+| Self-Hosting with Docker & Linux                                                           |
+| Basic Git and GitHub — Essentials                                                          |
+| Cisco Networking Basics                                                                    |
+| Primeiros Passos no Linux                                                                  |
+| Python for Beginners                                                                       |
+| Power BI Completo — Do Básico ao Avançado                                                  |
 
-- **C# — Aplicando Princípios SOLID na prática**
-    
-- **Primeiros Passos no Linux — Conceitos e Principais Comandos**
-    
-- **Power BI Completo — Do Básico ao Avançado**
-    
-- **Cisco Networking Basics**
-    
-- **Master Electron: Desktop Apps with HTML, JavaScript & CSS**
-    
 
 ---
 
@@ -318,20 +336,40 @@ The project aims to provide an experience similar to modding frameworks such as 
 - Git and GitHub.
     
 
+### [Stick2Planner](https://github.com/MikeMequis1/Stick2Planner)
+
+> **October 2026 — Present**
+
+Development of a cross-platform visual planner using **Flutter and Dart**, designed to organize tasks, events, appointments, and notes through an **interactive sticky-note-based interface**. It uses **SQLite** and **Drift** for local data persistence, with an **offline-first** approach.
+
+The ecosystem also includes [Stick2Server](https://github.com/MikeMequis1/stick2server), a companion service developed in Dart to enable **data synchronization** between devices.
+
+**Technologies and concepts:**
+
+- Flutter and Dart;
+    
+- SQLite and Drift;
+    
+- Cross-platform development;
+    
+- Offline-first architecture;
+    
+- Local data persistence;
+    
+- Client-server communication.
+
 ---
 
-## [📜 Certifications](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/)
-
-- **C# — Applying SOLID Principles in Practice**
-    
-- **First Steps in Linux — Concepts and Main Commands**
-    
-- **Complete Power BI — From Beginner to Advanced**
-    
-- **Cisco Networking Basics**
-    
-- **Master Electron: Desktop Apps with HTML, JavaScript & CSS**
-    
+| [📜 Certifications](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/) |
+| ------------------------------------------------------------------------------------------- |
+| C# — Applying SOLID Principles in Practice                                                  |
+| Master Electron: Desktop Apps with HTML, JavaScript & CSS                                   |
+| Self-Hosting with Docker & Linux                                                            |
+| Basic Git and GitHub — Essentials                                                           |
+| Cisco Networking Basics                                                                     |
+| First Steps in Linux — Concepts and Main Commands                                           |
+| Python for Beginners                                                                        |
+| Complete Power BI — From Beginner to Advanced                                               |
 
 ---
 
