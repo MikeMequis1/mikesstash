@@ -13,23 +13,25 @@
 > **Janeiro de 2025 — Setembro de 2026**  
 > São Bernardo do Campo, São Paulo
 
-Atuação no desenvolvimento e manutenção de **aplicações .NET** para gestão de exames e fluxos de trabalho em ambientes médicos, participando tanto da construção de **interfaces** quanto da implementação de **funcionalidades** e **processos de negócio**.
+Atuação no desenvolvimento e na manutenção de uma **aplicação desktop .NET para relatórios médicos**, utilizando **C#, XAML e WPF**, com organização arquitetural baseada em **MVVM e Prism**.
 
 **Principais atividades:**
 
-- Desenvolvimento e manutenção de aplicações desktop utilizando **C#, .NET, WPF e XAML**, com arquitetura **MVVM** e **Prism**;
+- Desenvolvimento e manutenção da aplicação desktop com **C#, .NET, WPF e XAML**;
     
-- Implementação de interfaces para **visualização e gerenciamento de laudos médicos e exames radiológico**s, incluindo integração com recursos de visualização de imagens;
+- Manutenção e integração com aplicações **ASP.NET existentes**, por meio do consumo de suas **APIs HTTP** e da integração com outros sistemas;
     
-- Desenvolvimento de funcionalidades voltadas à **automação de processos, distribuição de exames e gerenciamento de filas de trabalho**;
+- Organização da aplicação com os padrões **MVVM** e **Prism**;
     
-- Implementação de **regras de negócio e configurações operacionais adaptáveis** às necessidades de diferentes unidades médicas;
+- Acesso a bancos de dados remotos com **Entity Framework e LINQ**, principalmente para consultas;
     
-- Utilização de **Entity Framework e SQL** para persistência e manipulação de dados;
+- Utilização de **SQL Server** como banco de dados principal e de **SQLite** pontualmente para consultas, manutenção e verificação de dados;
     
-- Análise de requisitos, correção de problemas, manutenção evolutiva e documentação técnica;
+- Investigação de bases de código existentes, **debugging**, correção de bugs e implementação de alterações e funcionalidades;
     
-- Utilização de **Git** para controle de versão e organização de releases.
+- Utilização de **Git** para controle de versão e criação de **Pull Requests**;
+    
+- Execução de **testes manuais e de integração** em colaboração com a equipe de qualidade (QA).
 
 ---
 
@@ -214,26 +216,25 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 > **January 2025 — September 2026**  
 > São Bernardo do Campo, São Paulo, Brazil
 
+Worked on the development and maintenance of a **.NET desktop application for medical reporting**, using **C#, XAML, and WPF**, with an architecture organized around **MVVM and Prism**.
+
 **Main responsibilities:**
 
-- Development of front-end and back-end features using **C#** and **XAML**;
+- Developed and maintained the desktop application using **C#, .NET, WPF, and XAML**;
     
-- Development and maintenance of applications using **.NET, ASP.NET, WPF, MVVM, Prism, and Entity Framework**;
+- Maintained and integrated with **existing ASP.NET applications** by consuming their **HTTP APIs** and connecting them with other systems;
     
-- Requirements analysis and feature implementation;
+- Organized application components using **MVVM** and **Prism**;
     
-- Bug fixing and evolutionary maintenance;
+- Accessed remote databases with **Entity Framework and LINQ**, primarily for queries;
     
-- System integration;
+- Used **SQL Server** as the primary database and **SQLite** occasionally for queries, maintenance, and data verification;
     
-- Use of **Git** for version control and release organization;
+- Investigated existing codebases, performed **debugging**, fixed bugs, and implemented changes and features;
     
-- Application of software architecture and engineering best practices;
+- Used **Git** for version control and authored **Pull Requests**;
     
-- Contribution to application quality, performance, and usability improvements;
-    
-- Technical documentation.
-    
+- Performed **manual and integration testing** in collaboration with the quality assurance (QA) team.
 
 ---
 
