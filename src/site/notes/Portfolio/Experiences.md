@@ -6,6 +6,8 @@
 :::lang pt
 # 🏆 Experiências
 
+Engenheiro de Computação em formação, com experiência profissional em desenvolvimento e manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**. Atuação com integração de APIs HTTP, Entity Framework, SQL Server, debugging e versionamento com Git. Também desenvolve projetos pessoais envolvendo arquitetura modular, automação e integração entre sistemas.
+
 ## 💻 Experiência profissional
 
 ### Junior .NET Developer — Mobilemed Soluções Médicas
@@ -40,7 +42,7 @@ Atuação no desenvolvimento e na manutenção de uma **aplicação desktop .NET
 ### Bacharelado em Engenharia de Computação
 
 > **Faculdade Engenheiro Salvador Arena — FESA**  
-> **Agosto de 2022 — Dezembro de 2026**
+> **Janeiro de 2022 — Dezembro de 2026**
 
 Formação multidisciplinar em Engenharia de Computação, combinando fundamentos de programação, sistemas computacionais, bancos de dados e tecnologias de software.
 
@@ -111,7 +113,7 @@ Projeto de desenvolvimento de uma **plataforma de modding para _Dust: An Elysian
 
 O projeto busca fornecer uma experiência semelhante a frameworks de modding como o **SMAPI**, permitindo carregar módulos e patches em tempo de execução e estender o comportamento do jogo sem modificar diretamente seus arquivos originais.
 
-O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods** até a implementação do runtime, sistema de patches baseado em **Harmony**, infraestrutura de módulos e suporte às versões **Windows e Linux** do jogo. O projeto envolve **engenharia reversa, investigação de código existente, análise de executáveis, compatibilidade entre runtimes e experimentação com diferentes abordagens de integração**, servindo como um laboratório pessoal para aprofundar conhecimentos em C#, .NET, sistemas e arquitetura de software.
+O desenvolvimento envolve a criação do **launcher e gerenciador de mods**, do runtime, do sistema de patches baseado em **Harmony** e da infraestrutura modular, com suporte às versões **Windows e Linux** do jogo. O projeto também explora arquitetura modular, comunicação entre processos e automação. A **engenharia reversa permanece como uma frente planejada**, ainda sem execução prática consolidada.
 
 **Tecnologias e conceitos:**
 
@@ -120,8 +122,6 @@ O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods*
 - Harmony;
     
 - Modding e runtime patching;
-    
-- Engenharia reversa;
     
 - Reflexão e carregamento dinâmico de assemblies;
     
@@ -178,24 +178,24 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 
 - **Português** — Nativo
     
-- **Inglês** — Proficiência profissional / avançado
+- **Inglês** — Intermediário-avançado (autodeclarado)
     
 
 ---
 
 ## 🧰 Competências
 
-### Desenvolvimento
+### Experiência profissional
 
-**C# · C++ · Python · .NET · ASP.NET · WPF · XAML · Prism · Entity Framework · Harmony**
+**C# · .NET · ASP.NET (manutenção e integração) · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · SQL (consultas) · Git · Testes manuais e de integração**
 
-### Dados
+### Projetos e contexto acadêmico
 
-**SQL · SQL Server · SQLite · Power BI**
+**C++ · Harmony / runtime patching · Linux**
 
-### Ferramentas
+### Conhecimentos adicionais declarados
 
-**Git · GitHub · Microsoft Office · Notion · Electron**
+**Python (básico) · JavaScript · Desenvolvimento assistido por IA**
 
 ### Competências profissionais
 
@@ -208,6 +208,8 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 :::lang en
 
 # 🏆 Experiences
+
+Computer Engineering student with professional experience developing and maintaining desktop applications in **C# and .NET**, using **WPF, XAML, MVVM, and Prism**. Experience integrating HTTP APIs, Entity Framework, SQL Server, debugging, and version control with Git. Also develops personal projects involving modular architecture, automation, and system integration.
 
 ## 💻 Professional experience
 
@@ -243,7 +245,7 @@ Worked on the development and maintenance of a **.NET desktop application for me
 ### Bachelor's Degree in Computer Engineering
 
 > **Faculdade Engenheiro Salvador Arena — FESA**  
-> **August 2022 — December 2026**
+> **January 2022 — December 2026**
 
 Multidisciplinary education in Computer Engineering, combining programming fundamentals, computer systems, databases, and software technologies.
 
@@ -312,7 +314,7 @@ The project used an **Arduino UNO R3** to measure light intensity, temperature, 
 
 A **modding platform for _Dust: An Elysian Tail_** developed to explore software engineering, .NET application modification, and cross-platform development.
 
-The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files. Development covers from the **launcher and mod manager** to the runtime, **Harmony-based patching system**, module infrastructure, and support for the game's **Windows and Linux** versions. The project involves **reverse engineering, investigation of existing code, executable analysis, runtime compatibility, and experimentation with different integration approaches**, serving as a personal laboratory for deepening knowledge of C#, .NET, systems, and software architecture.
+The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files. Development covers the **launcher and mod manager**, runtime, **Harmony-based patching system**, and modular infrastructure, with support for the game's **Windows and Linux** versions. The project also explores modular architecture, inter-process communication, and automation. **Reverse engineering remains a planned area of work** and has not yet been carried out in practice.
 
 **Technologies and concepts:**
 
@@ -321,8 +323,6 @@ The project aims to provide an experience similar to modding frameworks such as 
 - Harmony;
     
 - Modding and runtime patching;
-    
-- Reverse engineering;
     
 - Reflection and dynamic assembly loading;
     
@@ -378,24 +378,24 @@ The ecosystem also includes [Stick2Server](https://github.com/MikeMequis1/stick2
 
 - **Portuguese** — Native
     
-- **English** — Full professional proficiency / Advanced
+- **English** — Upper-intermediate to advanced (self-reported)
     
 
 ---
 
 ## 🧰 Skills
 
-### Development
+### Professional experience
 
-**C# · C++ · Python · .NET · ASP.NET · WPF · XAML · Prism · Entity Framework · Harmony**
+**C# · .NET · ASP.NET (maintenance and integration) · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · SQL (queries) · Git · Manual and integration testing**
 
-### Data
+### Projects and academic experience
 
-**SQL · SQL Server · SQLite · Power BI**
+**C++ · Harmony / runtime patching · Linux**
 
-### Tools
+### Additional self-reported knowledge
 
-**Git · GitHub · Microsoft Office · Notion · Electron**
+**Python (basic) · JavaScript · AI-assisted development**
 
 ### Professional skills
 
