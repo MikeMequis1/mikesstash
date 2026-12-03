@@ -6,6 +6,8 @@
 :::lang pt
 # 🏆 Experiências
 
+Engenheiro de Computação em formação, com experiência profissional em desenvolvimento e manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**. Atuação com integração de APIs HTTP, Entity Framework, SQL Server, debugging e versionamento com Git. Também desenvolve projetos pessoais envolvendo arquitetura modular, automação e integração entre sistemas.
+
 ## 💻 Experiência profissional
 
 ### Junior .NET Developer — Mobilemed Soluções Médicas
@@ -13,23 +15,25 @@
 > **Janeiro de 2025 — Setembro de 2026**  
 > São Bernardo do Campo, São Paulo
 
-Atuação no desenvolvimento e manutenção de **aplicações .NET** para gestão de exames e fluxos de trabalho em ambientes médicos, participando tanto da construção de **interfaces** quanto da implementação de **funcionalidades** e **processos de negócio**.
+Atuação no desenvolvimento e na manutenção de uma **aplicação desktop .NET para relatórios médicos**, utilizando **C#, XAML e WPF**, com organização arquitetural baseada em **MVVM e Prism**.
 
 **Principais atividades:**
 
-- Desenvolvimento e manutenção de aplicações desktop utilizando **C#, .NET, WPF e XAML**, com arquitetura **MVVM** e **Prism**;
+- Desenvolvimento e manutenção da aplicação desktop com **C#, .NET, WPF e XAML**;
     
-- Implementação de interfaces para **visualização e gerenciamento de laudos médicos e exames radiológico**s, incluindo integração com recursos de visualização de imagens;
+- Manutenção e integração com aplicações **ASP.NET existentes**, por meio do consumo de suas **APIs HTTP** e da integração com outros sistemas;
     
-- Desenvolvimento de funcionalidades voltadas à **automação de processos, distribuição de exames e gerenciamento de filas de trabalho**;
+- Organização da aplicação com os padrões **MVVM** e **Prism**;
     
-- Implementação de **regras de negócio e configurações operacionais adaptáveis** às necessidades de diferentes unidades médicas;
+- Acesso a bancos de dados remotos com **Entity Framework e LINQ**, principalmente para consultas;
     
-- Utilização de **Entity Framework e SQL** para persistência e manipulação de dados;
+- Utilização de **SQL Server** como banco de dados principal e de **SQLite** pontualmente para consultas, manutenção e verificação de dados;
     
-- Análise de requisitos, correção de problemas, manutenção evolutiva e documentação técnica;
+- Investigação de bases de código existentes, **debugging**, correção de bugs e implementação de alterações e funcionalidades;
     
-- Utilização de **Git** para controle de versão e organização de releases.
+- Utilização de **Git** para controle de versão e criação de **Pull Requests**;
+    
+- Execução de **testes manuais e de integração** em colaboração com a equipe de qualidade (QA).
 
 ---
 
@@ -38,7 +42,7 @@ Atuação no desenvolvimento e manutenção de **aplicações .NET** para gestã
 ### Bacharelado em Engenharia de Computação
 
 > **Faculdade Engenheiro Salvador Arena — FESA**  
-> **Agosto de 2022 — Dezembro de 2026**
+> **Janeiro de 2022 — Dezembro de 2026**
 
 Formação multidisciplinar em Engenharia de Computação, combinando fundamentos de programação, sistemas computacionais, bancos de dados e tecnologias de software.
 
@@ -109,7 +113,7 @@ Projeto de desenvolvimento de uma **plataforma de modding para _Dust: An Elysian
 
 O projeto busca fornecer uma experiência semelhante a frameworks de modding como o **SMAPI**, permitindo carregar módulos e patches em tempo de execução e estender o comportamento do jogo sem modificar diretamente seus arquivos originais.
 
-O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods** até a implementação do runtime, sistema de patches baseado em **Harmony**, infraestrutura de módulos e suporte às versões **Windows e Linux** do jogo. O projeto envolve **engenharia reversa, investigação de código existente, análise de executáveis, compatibilidade entre runtimes e experimentação com diferentes abordagens de integração**, servindo como um laboratório pessoal para aprofundar conhecimentos em C#, .NET, sistemas e arquitetura de software.
+O desenvolvimento envolve a criação do **launcher e gerenciador de mods**, do runtime, do sistema de patches baseado em **Harmony** e da infraestrutura modular, com suporte às versões **Windows e Linux** do jogo. O projeto também explora arquitetura modular, comunicação entre processos e automação. A **engenharia reversa permanece como uma frente planejada**, ainda sem execução prática consolidada.
 
 **Tecnologias e conceitos:**
 
@@ -118,8 +122,6 @@ O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods*
 - Harmony;
     
 - Modding e runtime patching;
-    
-- Engenharia reversa;
     
 - Reflexão e carregamento dinâmico de assemblies;
     
@@ -176,24 +178,24 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 
 - **Português** — Nativo
     
-- **Inglês** — Proficiência profissional / avançado
+- **Inglês** — Intermediário-avançado (autodeclarado)
     
 
 ---
 
 ## 🧰 Competências
 
-### Desenvolvimento
+### Experiência profissional
 
-**C# · C++ · Python · .NET · ASP.NET · WPF · XAML · Prism · Entity Framework · Harmony**
+**C# · .NET · ASP.NET (manutenção e integração) · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · SQL (consultas) · Git · Testes manuais e de integração**
 
-### Dados
+### Projetos e contexto acadêmico
 
-**SQL · SQL Server · SQLite · Power BI**
+**C++ · Harmony / runtime patching · Linux**
 
-### Ferramentas
+### Conhecimentos adicionais declarados
 
-**Git · GitHub · Microsoft Office · Notion · Electron**
+**Python (básico) · JavaScript · Desenvolvimento assistido por IA**
 
 ### Competências profissionais
 
@@ -207,6 +209,8 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 
 # 🏆 Experiences
 
+Computer Engineering student with professional experience developing and maintaining desktop applications in **C# and .NET**, using **WPF, XAML, MVVM, and Prism**. Experience integrating HTTP APIs, Entity Framework, SQL Server, debugging, and version control with Git. Also develops personal projects involving modular architecture, automation, and system integration.
+
 ## 💻 Professional experience
 
 ### Junior .NET Developer — Mobilemed Soluções Médicas
@@ -214,26 +218,25 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 > **January 2025 — September 2026**  
 > São Bernardo do Campo, São Paulo, Brazil
 
+Worked on the development and maintenance of a **.NET desktop application for medical reporting**, using **C#, XAML, and WPF**, with an architecture organized around **MVVM and Prism**.
+
 **Main responsibilities:**
 
-- Development of front-end and back-end features using **C#** and **XAML**;
+- Developed and maintained the desktop application using **C#, .NET, WPF, and XAML**;
     
-- Development and maintenance of applications using **.NET, ASP.NET, WPF, MVVM, Prism, and Entity Framework**;
+- Maintained and integrated with **existing ASP.NET applications** by consuming their **HTTP APIs** and connecting them with other systems;
     
-- Requirements analysis and feature implementation;
+- Organized application components using **MVVM** and **Prism**;
     
-- Bug fixing and evolutionary maintenance;
+- Accessed remote databases with **Entity Framework and LINQ**, primarily for queries;
     
-- System integration;
+- Used **SQL Server** as the primary database and **SQLite** occasionally for queries, maintenance, and data verification;
     
-- Use of **Git** for version control and release organization;
+- Investigated existing codebases, performed **debugging**, fixed bugs, and implemented changes and features;
     
-- Application of software architecture and engineering best practices;
+- Used **Git** for version control and authored **Pull Requests**;
     
-- Contribution to application quality, performance, and usability improvements;
-    
-- Technical documentation.
-    
+- Performed **manual and integration testing** in collaboration with the quality assurance (QA) team.
 
 ---
 
@@ -242,7 +245,7 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 ### Bachelor's Degree in Computer Engineering
 
 > **Faculdade Engenheiro Salvador Arena — FESA**  
-> **August 2022 — December 2026**
+> **January 2022 — December 2026**
 
 Multidisciplinary education in Computer Engineering, combining programming fundamentals, computer systems, databases, and software technologies.
 
@@ -311,7 +314,7 @@ The project used an **Arduino UNO R3** to measure light intensity, temperature, 
 
 A **modding platform for _Dust: An Elysian Tail_** developed to explore software engineering, .NET application modification, and cross-platform development.
 
-The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files. Development covers from the **launcher and mod manager** to the runtime, **Harmony-based patching system**, module infrastructure, and support for the game's **Windows and Linux** versions. The project involves **reverse engineering, investigation of existing code, executable analysis, runtime compatibility, and experimentation with different integration approaches**, serving as a personal laboratory for deepening knowledge of C#, .NET, systems, and software architecture.
+The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files. Development covers the **launcher and mod manager**, runtime, **Harmony-based patching system**, and modular infrastructure, with support for the game's **Windows and Linux** versions. The project also explores modular architecture, inter-process communication, and automation. **Reverse engineering remains a planned area of work** and has not yet been carried out in practice.
 
 **Technologies and concepts:**
 
@@ -320,8 +323,6 @@ The project aims to provide an experience similar to modding frameworks such as 
 - Harmony;
     
 - Modding and runtime patching;
-    
-- Reverse engineering;
     
 - Reflection and dynamic assembly loading;
     
@@ -377,24 +378,24 @@ The ecosystem also includes [Stick2Server](https://github.com/MikeMequis1/stick2
 
 - **Portuguese** — Native
     
-- **English** — Full professional proficiency / Advanced
+- **English** — Upper-intermediate to advanced (self-reported)
     
 
 ---
 
 ## 🧰 Skills
 
-### Development
+### Professional experience
 
-**C# · C++ · Python · .NET · ASP.NET · WPF · XAML · Prism · Entity Framework · Harmony**
+**C# · .NET · ASP.NET (maintenance and integration) · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · SQL (queries) · Git · Manual and integration testing**
 
-### Data
+### Projects and academic experience
 
-**SQL · SQL Server · SQLite · Power BI**
+**C++ · Harmony / runtime patching · Linux**
 
-### Tools
+### Additional self-reported knowledge
 
-**Git · GitHub · Microsoft Office · Notion · Electron**
+**Python (basic) · JavaScript · AI-assisted development**
 
 ### Professional skills
 
