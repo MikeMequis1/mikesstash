@@ -10,9 +10,9 @@
 
 ## Engenheiro de Computação | Desenvolvedor de Software .NET
 
-Sou **Engenheiro de Computação pela Faculdade Engenheiro Salvador Arena**, com experiência profissional em desenvolvimento e manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**.
+Sou formado em **Engenharia de Computação pela Faculdade Engenheiro Salvador Arena** e atuo com desenvolvimento e manutenção de software. Tenho experiência profissional com aplicações desktop desenvolvidas em **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**.
 
-Tenho experiência com **integração de APIs HTTP**, Entity Framework, SQL Server, debugging e versionamento com Git. Também desenvolvo projetos pessoais envolvendo **arquitetura modular, automação e integração entre sistemas**, explorando diferentes formas de construir ferramentas e ampliar aplicações existentes.
+Também trabalhei com **integração de APIs HTTP**, Entity Framework, SQL Server, depuração de aplicações e controle de versão com Git. Nos projetos pessoais, exploro **arquitetura modular, automação e integração entre sistemas**, além do desenvolvimento de ferramentas e extensões para aplicações existentes.
 
 ### 🧰 Principais tecnologias
 
@@ -26,9 +26,9 @@ _C# · .NET · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL S
 
 ## Computer Engineer | .NET Software Developer
 
-I am a **Computer Engineer from Faculdade Engenheiro Salvador Arena**, with professional experience developing and maintaining desktop applications in **C# and .NET**, using **WPF, XAML, MVVM, and Prism**.
+I hold a degree in **Computer Engineering from Faculdade Engenheiro Salvador Arena** and work in software development and maintenance. My professional experience includes desktop applications built with **C# and .NET**, using **WPF, XAML, MVVM, and Prism**.
 
-My experience includes **HTTP API integration**, Entity Framework, SQL Server, debugging, and version control with Git. I also develop personal projects involving **modular architecture, automation, and system integration**, exploring different ways to build tools and extend existing applications.
+I have also worked with **HTTP API integration**, Entity Framework, SQL Server, application debugging, and Git version control. In my personal projects, I explore **modular architecture, automation, and system integration**, as well as the development of tools and extensions for existing applications.
 
 ### 🧰 Core technologies
 
