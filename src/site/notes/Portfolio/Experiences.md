@@ -250,7 +250,7 @@ The project used an **Arduino UNO R3** to measure light intensity, temperature, 
 
 > **July 2025 — Present**
 
-A **modding platform for _Dust: An Elysian Tail_** developed to explore software engineering, .NET application modification, and cross-platform development.
+I am developing a **modding platform for _Dust: An Elysian Tail_**, focused on software engineering, extending .NET applications, and supporting multiple operating systems.
 
 The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files.
 
