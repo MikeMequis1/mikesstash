@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/portfolio/mini-bio/","title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"},"dg-note-properties":{"dgShowComments":false,"navOrder":1,"isPortfolioViewableOnly":true,"cardDescription":{"pt":"Engenheiro de Computação e desenvolvedor interessado em software, jogos, modding e experimentação técnica, explorando diferentes formas de transformar ideias em projetos.","en":"Computer engineer and developer interested in software, games, modding, and technical experimentation, exploring different ways to turn ideas into projects."},"title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"}}}
+{"dg-publish":true,"permalink":"/portfolio/mini-bio/","title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"},"dg-note-properties":{"dgShowComments":false,"navOrder":1,"isPortfolioViewableOnly":true,"cardDescription":{"pt":"Engenheiro de Computação e desenvolvedor de software .NET, com experiência em aplicações desktop, integração de sistemas e projetos pessoais de software.","en":"Computer Engineer and .NET software developer with experience in desktop applications, system integration, and personal software projects."},"title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"}}}
 ---
 
 :::social-coins-portfolio
@@ -8,17 +8,15 @@
 
 :::lang pt
 
-## Engenheiro de Computação & Desenvolvedor .NET
+## Engenheiro de Computação | Desenvolvedor de Software .NET
 
-Sou **Engenheiro de Computação** e **Desenvolvedor .NET**, com experiência no desenvolvimento e manutenção de aplicações utilizando **C#, .NET, WPF, XAML, Prism e Entity Framework**.
+Sou formado em **Engenharia de Computação pela Faculdade Engenheiro Salvador Arena** e atuo com desenvolvimento e manutenção de software. Tenho experiência profissional com aplicações desktop desenvolvidas em **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**.
 
-Atuo no desenvolvimento de software combinando **pensamento analítico, resolução de problemas e interesse por sistemas e tecnologias**. Tenho especial interesse por **engenharia de software, desenvolvimento de ferramentas, programação de jogos e exploração de novas tecnologias**, interesses que também aparecem nos meus projetos pessoais.
-
-Atualmente, trabalho como **Desenvolvedor .NET Júnior**, participando de diferentes etapas do ciclo de desenvolvimento de software, incluindo **implementação de funcionalidades, manutenção, correção de problemas, integração de sistemas e evolução da qualidade e usabilidade das aplicações**.
+Também trabalhei com **integração de APIs HTTP**, Entity Framework, SQL Server, depuração de aplicações e controle de versão com Git. Nos projetos pessoais, exploro **arquitetura modular, automação e integração entre sistemas**, além do desenvolvimento de ferramentas e extensões para aplicações existentes.
 
 ### 🧰 Principais tecnologias
 
-_C# · .NET · WPF · XAML · Prism · Entity Framework · SQL · SQL Server · C++ · Python · Git_
+_C# · .NET · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · Git_
 
 [< Voltar](/portfolio/)
 
@@ -26,17 +24,15 @@ _C# · .NET · WPF · XAML · Prism · Entity Framework · SQL · SQL Server · 
 
 :::lang en
 
-## Computer Engineer & .NET Developer
+## Computer Engineer | .NET Software Developer
 
-I am a **Computer Engineer** and **.NET Developer** with experience in developing and maintaining applications using **C#, .NET, WPF, XAML, Prism, and Entity Framework**.
+I hold a degree in **Computer Engineering from Faculdade Engenheiro Salvador Arena** and work in software development and maintenance. My professional experience includes desktop applications built with **C# and .NET**, using **WPF, XAML, MVVM, and Prism**.
 
-My work combines **analytical thinking, problem-solving, and an interest in software systems and technologies**. I am particularly interested in **software engineering, tool development, game development, and exploring new technologies** — interests that are also reflected in my personal projects.
-
-I currently work as a **Junior .NET Developer**, contributing to different stages of the software development lifecycle, including **feature implementation, maintenance, troubleshooting, system integration, and improvements to application quality and usability**.
+I have also worked with **HTTP API integration**, Entity Framework, SQL Server, application debugging, and Git version control. In my personal projects, I explore **modular architecture, automation, and system integration**, as well as the development of tools and extensions for existing applications.
 
 ### 🧰 Core technologies
 
-_C# · .NET · WPF · XAML · Prism · Entity Framework · SQL · SQL Server · C++ · Python · Git_
+_C# · .NET · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · Git_
 
 [< Back](/portfolio/)
 

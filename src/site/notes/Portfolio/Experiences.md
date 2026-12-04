@@ -1,38 +1,31 @@
 ---
-{"dg-publish":true,"permalink":"/portfolio/experiences/","title":{"pt":"🏆 Experiências","en":"🏆 Experiences"},"dg-note-properties":{"dgShowComments":false,"isPortfolioViewableOnly":true,"navOrder":2,"cardDescription":{"pt":"Experiências acadêmicas e profissionais em desenvolvimento de software, reunindo projetos, aprendizados e tecnologias utilizadas ao longo da formação.","en":"Academic and professional experiences in software development, bringing together projects, learnings, and technologies used throughout my education."},"title":{"pt":"🏆 Experiências","en":"🏆 Experiences"}}}
+{"dg-publish":true,"permalink":"/portfolio/experiences/","title":{"pt":"🏆 Experiências","en":"🏆 Experiences"},"dg-note-properties":{"dgShowComments":false,"isPortfolioViewableOnly":true,"navOrder":2,"cardDescription":{"pt":"Experiências acadêmicas e profissionais em desenvolvimento de software, reunindo projetos, aprendizados e tecnologias utilizadas ao longo da formação.","en":"Academic and professional software development experience, bringing together projects, learnings, and technologies used throughout my education."},"title":{"pt":"🏆 Experiências","en":"🏆 Experiences"}}}
 ---
-
 
 :::lang pt
 # 🏆 Experiências
 
+Sou formado em **Engenharia de Computação pela Faculdade Engenheiro Salvador Arena**. Minha experiência profissional é voltada ao desenvolvimento e à manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**. Também trabalhei com integração de APIs HTTP, Entity Framework, SQL Server, depuração e controle de versão com Git. Em projetos pessoais, exploro arquitetura modular, automação e integração entre sistemas.
+
 ## 💻 Experiência profissional
 
-### Junior .NET Developer — Mobilemed Soluções Médicas
+### Desenvolvedor .NET Júnior — Mobilemed Soluções Médicas
 
 > **Janeiro de 2025 — Setembro de 2026**  
 > São Bernardo do Campo, São Paulo
 
+Trabalhei no desenvolvimento e na manutenção de uma **aplicação desktop .NET para relatórios médicos**, desenvolvida com **C#, XAML e WPF** e organizada com os padrões **MVVM e Prism**.
+
 **Principais atividades:**
 
-- Desenvolvimento de funcionalidades de front-end e back-end utilizando **C#** e **XAML**;
-    
-- Desenvolvimento e manutenção de aplicações utilizando **.NET, ASP.NET, WPF, MVVM, Prism e Entity Framework**;
-    
-- Análise de requisitos e implementação de novas funcionalidades;
-    
-- Correção de problemas e manutenção evolutiva;
-    
-- Integração entre sistemas;
-    
-- Utilização de **Git** para controle de versão e organização de releases;
-    
-- Aplicação de boas práticas de arquitetura e engenharia de software;
-    
-- Participação em melhorias de qualidade, desempenho e usabilidade das aplicações;
-    
-- Produção e manutenção de documentação técnica.
-    
+- Desenvolvimento e manutenção da aplicação desktop com **C#, .NET, WPF e XAML**;
+- Manutenção e integração com aplicações **ASP.NET existentes**, por meio do consumo de suas **APIs HTTP** e da integração com outros sistemas;
+- Organização da aplicação com os padrões **MVVM** e **Prism**;
+- Acesso a bancos de dados remotos com **Entity Framework e LINQ**, principalmente para consultas;
+- Utilização de **SQL Server** como banco de dados principal e de **SQLite** pontualmente para consultas, manutenção e verificação de dados;
+- Investigação de bases de código existentes, **debugging**, correção de bugs e implementação de alterações e funcionalidades;
+- Utilização de **Git** para controle de versão e criação de **Pull Requests**;
+- Execução de **testes manuais e de integração** em colaboração com a equipe de qualidade (QA).
 
 ---
 
@@ -41,18 +34,18 @@
 ### Bacharelado em Engenharia de Computação
 
 > **Faculdade Engenheiro Salvador Arena — FESA**  
-> **Agosto de 2022 — Dezembro de 2026**
+> **Janeiro de 2022 — Dezembro de 2026**
 
-Formação multidisciplinar em Engenharia de Computação, combinando fundamentos de programação, sistemas computacionais, bancos de dados e tecnologias de software.
+Concluí a graduação em Engenharia de Computação, que reuniu conteúdos de programação, sistemas computacionais, bancos de dados e desenvolvimento de software.
 
-A graduação também proporcionou experiências práticas de desenvolvimento através de projetos acadêmicos, incluindo aplicações baseadas em **C#, C++, Java e Python**, sistemas com interfaces gráficas e projetos envolvendo hardware e aquisição de dados.
+Durante o curso, desenvolvi projetos acadêmicos com **C#, C++, Java e Python**, incluindo aplicações com interfaces gráficas e trabalhos envolvendo hardware e aquisição de dados.
 
 ### Ensino Médio
 
 > **Colégio Termomecanica**  
 > **Fevereiro de 2018 — Dezembro de 2020**
 
-Formação de nível médio concluída antes do ingresso na graduação em Engenharia de Computação.
+Concluí o Ensino Médio no Colégio Termomecanica em 2020.
 
 ---
 
@@ -69,15 +62,10 @@ A aplicação contou com uma interface gráfica desenvolvida em **Windows Forms*
 **Tecnologias e conceitos:**
 
 - C#;
-    
 - Windows Forms;
-    
 - Desenvolvimento de jogos;
-    
 - Interfaces gráficas;
-    
 - Integração de recursos multimídia.
-    
 
 ### [Data Hopper](https://github.com/fesa-academic-projects/Data-Hopper)
 
@@ -89,16 +77,11 @@ O projeto utilizou um **Arduino UNO R3** para realizar medições de intensidade
 
 **Tecnologias e conceitos:**
 
-- Arduino UNO R3;
-    
+- Arduino UNO R3 e C++;
 - Sensores ambientais;
-    
 - Aquisição e processamento de dados;
-    
 - Monitoramento de limites;
-    
 - Registro de medições.
-    
 
 ---
 
@@ -108,78 +91,70 @@ O projeto utilizou um **Arduino UNO R3** para realizar medições de intensidade
 
 > **Julho de 2025 — Presente**
 
-Projeto de desenvolvimento de uma **plataforma de modding para _Dust: An Elysian Tail_**, criada para explorar técnicas de engenharia de software, modificação de aplicações .NET e desenvolvimento multiplataforma.
+Desenvolvo uma **plataforma de modding para _Dust: An Elysian Tail_**, com foco em engenharia de software, extensão de aplicações .NET e suporte a diferentes sistemas operacionais.
 
 O projeto busca fornecer uma experiência semelhante a frameworks de modding como o **SMAPI**, permitindo carregar módulos e patches em tempo de execução e estender o comportamento do jogo sem modificar diretamente seus arquivos originais.
 
-O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods** até a implementação do runtime, sistema de patches baseado em **Harmony**, infraestrutura de módulos e suporte às versões **Windows e Linux** do jogo. O projeto envolve **engenharia reversa, investigação de código existente, análise de executáveis, compatibilidade entre runtimes e experimentação com diferentes abordagens de integração**, servindo como um laboratório pessoal para aprofundar conhecimentos em C#, .NET, sistemas e arquitetura de software.
+O desenvolvimento envolve a criação do **launcher e gerenciador de mods**, do runtime, do sistema de patches baseado em **Harmony** e da infraestrutura modular, com suporte às versões **Windows e Linux** do jogo. O projeto também explora arquitetura modular, comunicação entre processos e automação. A **engenharia reversa permanece como uma frente planejada**, ainda sem execução prática consolidada.
 
 **Tecnologias e conceitos:**
 
 - C# e .NET;
-    
-- Harmony;
-    
-- Modding e runtime patching;
-    
-- Engenharia reversa;
-    
+- Harmony e runtime patching;
+- Mono e FNA;
 - Reflexão e carregamento dinâmico de assemblies;
-    
 - Desenvolvimento multiplataforma;
-    
 - Windows e Linux;
-    
 - Electron;
-    
 - Arquitetura modular;
-    
 - Git e GitHub.
-    
+
+### [Stick2Planner](https://github.com/MikeMequis1/Stick2Planner)
+
+> **Outubro de 2026 — Presente**
+
+O **Stick2Planner** é um planner visual multiplataforma desenvolvido com **Flutter e Dart**. Ele permite organizar tarefas, eventos, compromissos e anotações em uma interface interativa baseada em post-its. Os dados são armazenados localmente com **SQLite** e **Drift**, permitindo o uso offline.
+
+O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2server), serviço complementar desenvolvido em Dart para viabilizar a **sincronização de dados** entre dispositivos.
+
+**Tecnologias e conceitos:**
+
+- Flutter e Dart;
+- SQLite e Drift;
+- Desenvolvimento multiplataforma;
+- Arquitetura offline-first;
+- Persistência local;
+- Comunicação cliente-servidor.
 
 ---
 
-## [📜 Certificações](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/)
-
-- **C# — Aplicando Princípios SOLID na prática**
-    
-- **Primeiros Passos no Linux — Conceitos e Principais Comandos**
-    
-- **Power BI Completo — Do Básico ao Avançado**
-    
-- **Cisco Networking Basics**
-    
-- **Master Electron: Desktop Apps with HTML, JavaScript & CSS**
-    
+| [📜 Certificações](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/) |
+| ------------------------------------------------------------------------------------------ |
+| C# — Aplicando Princípios SOLID na Prática                                                 |
+| Master Electron: Desktop Apps with HTML, JavaScript & CSS                                  |
+| Self-Hosting with Docker & Linux                                                           |
+| Basic Git and GitHub — Essentials                                                          |
+| Cisco Networking Basics                                                                    |
+| Primeiros Passos no Linux                                                                  |
+| Python for Beginners                                                                       |
+| Power BI Completo — Do Básico ao Avançado                                                  |
 
 ---
 
 ## 🌎 Idiomas
 
 - **Português** — Nativo
-    
-- **Inglês** — Proficiência profissional / avançado
-    
-
----
+- **Inglês** — TOEFL B2
 
 ## 🧰 Competências
 
-### Desenvolvimento
+### Experiência profissional
 
-**C# · C++ · Python · .NET · ASP.NET · WPF · XAML · Prism · Entity Framework · Harmony**
+**C# · .NET · ASP.NET (manutenção e integração) · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · SQL (consultas) · Git · Testes manuais e de integração**
 
-### Dados
+### Projetos e contexto acadêmico
 
-**SQL · SQL Server · SQLite · Power BI**
-
-### Ferramentas
-
-**Git · GitHub · Microsoft Office · Notion · Electron**
-
-### Competências profissionais
-
-**Pensamento analítico · Criatividade · Organização · Gestão de prioridades · Resolução de problemas · Aprendizado contínuo**
+**C++ · Harmony / runtime patching · Linux**
 
 [< Voltar](/portfolio/)
 
@@ -189,6 +164,8 @@ O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods*
 
 # 🏆 Experiences
 
+I hold a degree in **Computer Engineering from Faculdade Engenheiro Salvador Arena**. My professional experience focuses on developing and maintaining desktop applications with **C# and .NET**, using **WPF, XAML, MVVM, and Prism**. I have also worked with HTTP API integration, Entity Framework, SQL Server, debugging, and Git version control. In my personal projects, I explore modular architecture, automation, and system integration.
+
 ## 💻 Professional experience
 
 ### Junior .NET Developer — Mobilemed Soluções Médicas
@@ -196,26 +173,18 @@ O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods*
 > **January 2025 — September 2026**  
 > São Bernardo do Campo, São Paulo, Brazil
 
+Worked on the development and maintenance of a **.NET desktop application for medical reporting**, built with **C#, XAML, and WPF**, and structured around **MVVM and Prism**.
+
 **Main responsibilities:**
 
-- Development of front-end and back-end features using **C#** and **XAML**;
-    
-- Development and maintenance of applications using **.NET, ASP.NET, WPF, MVVM, Prism, and Entity Framework**;
-    
-- Requirements analysis and feature implementation;
-    
-- Bug fixing and evolutionary maintenance;
-    
-- System integration;
-    
-- Use of **Git** for version control and release organization;
-    
-- Application of software architecture and engineering best practices;
-    
-- Contribution to application quality, performance, and usability improvements;
-    
-- Technical documentation.
-    
+- Developed and maintained the desktop application using **C#, .NET, WPF, and XAML**;
+- Maintained and integrated with **existing ASP.NET applications** by consuming their **HTTP APIs** and connecting them with other systems;
+- Organized application components using **MVVM** and **Prism**;
+- Accessed remote databases with **Entity Framework and LINQ**, primarily for queries;
+- Used **SQL Server** as the primary database and **SQLite** occasionally for queries, maintenance, and data verification;
+- Investigated existing codebases, performed **debugging**, fixed bugs, and implemented changes and features;
+- Used **Git** for version control and authored **Pull Requests**;
+- Performed **manual and integration testing** in collaboration with the quality assurance (QA) team.
 
 ---
 
@@ -224,18 +193,18 @@ O desenvolvimento envolve desde a criação do **launcher e gerenciador de mods*
 ### Bachelor's Degree in Computer Engineering
 
 > **Faculdade Engenheiro Salvador Arena — FESA**  
-> **August 2022 — December 2026**
+> **January 2022 — December 2026**
 
-Multidisciplinary education in Computer Engineering, combining programming fundamentals, computer systems, databases, and software technologies.
+I completed my degree in Computer Engineering, which covered programming, computer systems, databases, and software development.
 
-The degree has also provided practical development experience through academic projects, including applications based on **C#, C++, Java and Python**, graphical interfaces, and projects involving hardware and data acquisition.
+During the course, I developed academic projects using **C#, C++, Java, and Python**, including graphical applications and projects involving hardware and data acquisition.
 
 ### High School
 
 > **Colégio Termomecanica**  
 > **February 2018 — December 2020**
 
-Completed secondary education prior to pursuing a Bachelor's degree in Computer Engineering.
+I completed high school at Colégio Termomecanica in 2020.
 
 ---
 
@@ -252,15 +221,10 @@ The application featured a graphical interface developed with **Windows Forms**,
 **Technologies and concepts:**
 
 - C#;
-    
 - Windows Forms;
-    
 - Game development;
-    
 - Graphical interfaces;
-    
 - Multimedia integration.
-    
 
 ### [Data Hopper](https://github.com/fesa-academic-projects/Data-Hopper)
 
@@ -272,16 +236,11 @@ The project used an **Arduino UNO R3** to measure light intensity, temperature, 
 
 **Technologies and concepts:**
 
-- Arduino UNO R3;
-    
+- Arduino UNO R3 and C++;
 - Environmental sensors;
-    
 - Data acquisition and processing;
-    
 - Threshold monitoring;
-    
 - Measurement logging.
-    
 
 ---
 
@@ -291,76 +250,70 @@ The project used an **Arduino UNO R3** to measure light intensity, temperature, 
 
 > **July 2025 — Present**
 
-A **modding platform for _Dust: An Elysian Tail_** developed to explore software engineering, .NET application modification, and cross-platform development.
+I am developing a **modding platform for _Dust: An Elysian Tail_**, focused on software engineering, extending .NET applications, and supporting multiple operating systems.
 
-The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files. Development covers from the **launcher and mod manager** to the runtime, **Harmony-based patching system**, module infrastructure, and support for the game's **Windows and Linux** versions. The project involves **reverse engineering, investigation of existing code, executable analysis, runtime compatibility, and experimentation with different integration approaches**, serving as a personal laboratory for deepening knowledge of C#, .NET, systems, and software architecture.
+The project aims to provide an experience similar to modding frameworks such as **SMAPI**, allowing modules and runtime patches to be loaded dynamically and extending the game's behavior without directly modifying its original files.
+
+Development covers the **launcher and mod manager**, runtime, **Harmony-based patching system**, and modular infrastructure, with support for the game's **Windows and Linux** versions. The project also explores modular architecture, inter-process communication, and automation. **Reverse engineering remains a planned area of work** and has not yet been carried out in practice.
 
 **Technologies and concepts:**
 
 - C# and .NET;
-    
-- Harmony;
-    
-- Modding and runtime patching;
-    
-- Reverse engineering;
-    
+- Harmony and runtime patching;
+- Mono and FNA;
 - Reflection and dynamic assembly loading;
-    
 - Cross-platform development;
-    
 - Windows and Linux;
-    
 - Electron;
-    
 - Modular architecture;
-    
 - Git and GitHub.
-    
+
+### [Stick2Planner](https://github.com/MikeMequis1/Stick2Planner)
+
+> **October 2026 — Present**
+
+**Stick2Planner** is a cross-platform visual planner built with **Flutter and Dart**. It helps organize tasks, events, appointments, and notes through an interactive sticky-note-based interface. Data is stored locally using **SQLite** and **Drift**, allowing the app to work offline.
+
+The ecosystem also includes [Stick2Server](https://github.com/MikeMequis1/stick2server), a companion service developed in Dart to enable **data synchronization** between devices.
+
+**Technologies and concepts:**
+
+- Flutter and Dart;
+- SQLite and Drift;
+- Cross-platform development;
+- Offline-first architecture;
+- Local data persistence;
+- Client-server communication.
 
 ---
 
-## [📜 Certifications](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/)
-
-- **C# — Applying SOLID Principles in Practice**
-    
-- **First Steps in Linux — Concepts and Main Commands**
-    
-- **Complete Power BI — From Beginner to Advanced**
-    
-- **Cisco Networking Basics**
-    
-- **Master Electron: Desktop Apps with HTML, JavaScript & CSS**
-    
+| [📜 Certifications](https://www.linkedin.com/in/marcelo-m-medeiros/details/certifications/) |
+| ------------------------------------------------------------------------------------------- |
+| C# — Applying SOLID Principles in Practice                                                  |
+| Master Electron: Desktop Apps with HTML, JavaScript & CSS                                   |
+| Self-Hosting with Docker & Linux                                                            |
+| Basic Git and GitHub — Essentials                                                          |
+| Cisco Networking Basics                                                                    |
+| First Steps in Linux — Concepts and Main Commands                                           |
+| Python for Beginners                                                                        |
+| Complete Power BI — From Beginner to Advanced                                               |
 
 ---
 
 ## 🌎 Languages
 
 - **Portuguese** — Native
-    
-- **English** — Full professional proficiency / Advanced
-    
-
----
+- **English** — TOEFL B2
 
 ## 🧰 Skills
 
-### Development
+### Professional experience
 
-**C# · C++ · Python · .NET · ASP.NET · WPF · XAML · Prism · Entity Framework · Harmony**
+**C# · .NET · ASP.NET (maintenance and integration) · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · SQL (queries) · Git · Manual and integration testing**
 
-### Data
+### Projects and academic experience
 
-**SQL · SQL Server · SQLite · Power BI**
-
-### Tools
-
-**Git · GitHub · Microsoft Office · Notion · Electron**
-
-### Professional skills
-
-**Analytical thinking · Creativity · Organization · Priority management · Problem-solving · Continuous learning**
+**C++ · Harmony / runtime patching · Linux**
 
 [< Back](/portfolio/)
 
