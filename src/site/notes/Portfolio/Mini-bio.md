@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/portfolio/mini-bio/","title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"},"dg-note-properties":{"dgShowComments":false,"navOrder":1,"isPortfolioViewableOnly":true,"cardDescription":{"pt":"Engenheiro de Computação e desenvolvedor interessado em software, jogos, modding e experimentação técnica, explorando diferentes formas de transformar ideias em projetos.","en":"Computer engineer and developer interested in software, games, modding, and technical experimentation, exploring different ways to turn ideas into projects."},"title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"}}}
+{"dg-publish":true,"permalink":"/portfolio/mini-bio/","title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"},"dg-note-properties":{"dgShowComments":false,"navOrder":1,"isPortfolioViewableOnly":true,"cardDescription":{"pt":"Engenheiro de Computação e desenvolvedor de software .NET, com experiência em aplicações desktop, integração de sistemas e projetos pessoais de software.","en":"Computer Engineer and .NET software developer with experience in desktop applications, system integration, and personal software projects."},"title":{"pt":"👤 Mini-bio","en":"👤 Mini-bio"}}}
 ---
 
 :::social-coins-portfolio
@@ -8,15 +8,15 @@
 
 :::lang pt
 
-## Engenheiro de Computação & Desenvolvedor .NET
+## Engenheiro de Computação | Desenvolvedor de Software .NET
 
-Sou **Engenheiro de Computação** e **Desenvolvedor .NET**, com experiência no desenvolvimento e manutenção de aplicações utilizando **C#, .NET, WPF, XAML, Prism e Entity Framework**.
+Sou **Engenheiro de Computação pela Faculdade Engenheiro Salvador Arena**, com experiência profissional em desenvolvimento e manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**.
 
-Atuo no desenvolvimento de software combinando **pensamento analítico, resolução de problemas e interesse por sistemas e tecnologias**. Tenho especial interesse por **engenharia de software, desenvolvimento de ferramentas, programação de jogos e exploração de novas tecnologias**, interesses que também aparecem nos meus projetos pessoais.
+Tenho experiência com **integração de APIs HTTP**, Entity Framework, SQL Server, debugging e versionamento com Git. Também desenvolvo projetos pessoais envolvendo **arquitetura modular, automação e integração entre sistemas**, explorando diferentes formas de construir ferramentas e ampliar aplicações existentes.
 
 ### 🧰 Principais tecnologias
 
-_C# · .NET · WPF · XAML · Prism · Entity Framework · SQL · SQL Server · C++ · Python · Git_
+_C# · .NET · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · Git_
 
 [< Voltar](/portfolio/)
 
@@ -24,15 +24,15 @@ _C# · .NET · WPF · XAML · Prism · Entity Framework · SQL · SQL Server · 
 
 :::lang en
 
-## Computer Engineer & .NET Developer
+## Computer Engineer | .NET Software Developer
 
-I am a **Computer Engineer** and **.NET Developer** with experience in developing and maintaining applications using **C#, .NET, WPF, XAML, Prism, and Entity Framework**.
+I am a **Computer Engineer from Faculdade Engenheiro Salvador Arena**, with professional experience developing and maintaining desktop applications in **C# and .NET**, using **WPF, XAML, MVVM, and Prism**.
 
-My work combines **analytical thinking, problem-solving, and an interest in software systems and technologies**. I am particularly interested in **software engineering, tool development, game development, and exploring new technologies** — interests that are also reflected in my personal projects.
+My experience includes **HTTP API integration**, Entity Framework, SQL Server, debugging, and version control with Git. I also develop personal projects involving **modular architecture, automation, and system integration**, exploring different ways to build tools and extend existing applications.
 
 ### 🧰 Core technologies
 
-_C# · .NET · WPF · XAML · Prism · Entity Framework · SQL · SQL Server · C++ · Python · Git_
+_C# · .NET · WPF · XAML · MVVM · Prism · Entity Framework · LINQ · SQL Server · SQLite · Git_
 
 [< Back](/portfolio/)
 
