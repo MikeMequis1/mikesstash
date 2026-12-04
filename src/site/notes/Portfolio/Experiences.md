@@ -5,7 +5,7 @@
 :::lang pt
 # 🏆 Experiências
 
-Engenheiro de Computação pela **Faculdade Engenheiro Salvador Arena**, com experiência profissional em desenvolvimento e manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**. Atuação com integração de APIs HTTP, Entity Framework, SQL Server, debugging e versionamento com Git. Também desenvolve projetos pessoais envolvendo arquitetura modular, automação e integração entre sistemas.
+Sou formado em **Engenharia de Computação pela Faculdade Engenheiro Salvador Arena**. Minha experiência profissional é voltada ao desenvolvimento e à manutenção de aplicações desktop com **C# e .NET**, utilizando **WPF, XAML, MVVM e Prism**. Também trabalhei com integração de APIs HTTP, Entity Framework, SQL Server, depuração e controle de versão com Git. Em projetos pessoais, exploro arquitetura modular, automação e integração entre sistemas.
 
 ## 💻 Experiência profissional
 
@@ -14,7 +14,7 @@ Engenheiro de Computação pela **Faculdade Engenheiro Salvador Arena**, com exp
 > **Janeiro de 2025 — Setembro de 2026**  
 > São Bernardo do Campo, São Paulo
 
-Atuação no desenvolvimento e na manutenção de uma **aplicação desktop .NET para relatórios médicos**, utilizando **C#, XAML e WPF**, com organização arquitetural baseada em **MVVM e Prism**.
+Trabalhei no desenvolvimento e na manutenção de uma **aplicação desktop .NET para relatórios médicos**, desenvolvida com **C#, XAML e WPF** e organizada com os padrões **MVVM e Prism**.
 
 **Principais atividades:**
 
@@ -36,16 +36,16 @@ Atuação no desenvolvimento e na manutenção de uma **aplicação desktop .NET
 > **Faculdade Engenheiro Salvador Arena — FESA**  
 > **Janeiro de 2022 — Dezembro de 2026**
 
-Graduação concluída em Engenharia de Computação, com formação multidisciplinar que combina fundamentos de programação, sistemas computacionais, bancos de dados e tecnologias de software.
+Concluí a graduação em Engenharia de Computação, que reuniu conteúdos de programação, sistemas computacionais, bancos de dados e desenvolvimento de software.
 
-A formação também proporcionou experiências práticas de desenvolvimento através de projetos acadêmicos, incluindo aplicações baseadas em **C#, C++, Java e Python**, sistemas com interfaces gráficas e projetos envolvendo hardware e aquisição de dados.
+Durante o curso, desenvolvi projetos acadêmicos com **C#, C++, Java e Python**, incluindo aplicações com interfaces gráficas e trabalhos envolvendo hardware e aquisição de dados.
 
 ### Ensino Médio
 
 > **Colégio Termomecanica**  
 > **Fevereiro de 2018 — Dezembro de 2020**
 
-Ensino Médio concluído antes do ingresso na graduação em Engenharia de Computação.
+Concluí o Ensino Médio no Colégio Termomecanica em 2020.
 
 ---
 
@@ -91,7 +91,7 @@ O projeto utilizou um **Arduino UNO R3** para realizar medições de intensidade
 
 > **Julho de 2025 — Presente**
 
-Projeto de desenvolvimento de uma **plataforma de modding para _Dust: An Elysian Tail_**, criada para explorar técnicas de engenharia de software, modificação de aplicações .NET e desenvolvimento multiplataforma.
+Desenvolvo uma **plataforma de modding para _Dust: An Elysian Tail_**, com foco em engenharia de software, extensão de aplicações .NET e suporte a diferentes sistemas operacionais.
 
 O projeto busca fornecer uma experiência semelhante a frameworks de modding como o **SMAPI**, permitindo carregar módulos e patches em tempo de execução e estender o comportamento do jogo sem modificar diretamente seus arquivos originais.
 
@@ -113,7 +113,7 @@ O desenvolvimento envolve a criação do **launcher e gerenciador de mods**, do 
 
 > **Outubro de 2026 — Presente**
 
-Planner visual multiplataforma com **Flutter e Dart**, projetado para organizar tarefas, eventos, compromissos e anotações em uma **interface interativa** baseada em post-its. Utiliza **SQLite** e **Drift** para persistência local, com foco em **funcionamento offline**.
+O **Stick2Planner** é um planner visual multiplataforma desenvolvido com **Flutter e Dart**. Ele permite organizar tarefas, eventos, compromissos e anotações em uma interface interativa baseada em post-its. Os dados são armazenados localmente com **SQLite** e **Drift**, permitindo o uso offline.
 
 O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2server), serviço complementar desenvolvido em Dart para viabilizar a **sincronização de dados** entre dispositivos.
 
@@ -164,7 +164,7 @@ O ecossistema inclui o [Stick2Server](https://github.com/MikeMequis1/stick2serve
 
 # 🏆 Experiences
 
-Computer Engineer from **Faculdade Engenheiro Salvador Arena**, with professional experience developing and maintaining desktop applications in **C# and .NET**, using **WPF, XAML, MVVM, and Prism**. Experience integrating HTTP APIs, Entity Framework, SQL Server, debugging, and version control with Git. Also develops personal projects involving modular architecture, automation, and system integration.
+I hold a degree in **Computer Engineering from Faculdade Engenheiro Salvador Arena**. My professional experience focuses on developing and maintaining desktop applications with **C# and .NET**, using **WPF, XAML, MVVM, and Prism**. I have also worked with HTTP API integration, Entity Framework, SQL Server, debugging, and Git version control. In my personal projects, I explore modular architecture, automation, and system integration.
 
 ## 💻 Professional experience
 
@@ -173,7 +173,7 @@ Computer Engineer from **Faculdade Engenheiro Salvador Arena**, with professiona
 > **January 2025 — September 2026**  
 > São Bernardo do Campo, São Paulo, Brazil
 
-Worked on the development and maintenance of a **.NET desktop application for medical reporting**, using **C#, XAML, and WPF**, with an architecture organized around **MVVM and Prism**.
+Worked on the development and maintenance of a **.NET desktop application for medical reporting**, built with **C#, XAML, and WPF**, and structured around **MVVM and Prism**.
 
 **Main responsibilities:**
 
@@ -195,16 +195,16 @@ Worked on the development and maintenance of a **.NET desktop application for me
 > **Faculdade Engenheiro Salvador Arena — FESA**  
 > **January 2022 — December 2026**
 
-Completed Bachelor's degree in Computer Engineering, with multidisciplinary education combining programming fundamentals, computer systems, databases, and software technologies.
+I completed my degree in Computer Engineering, which covered programming, computer systems, databases, and software development.
 
-The degree also provided practical development experience through academic projects, including applications based on **C#, C++, Java, and Python**, graphical interfaces, and projects involving hardware and data acquisition.
+During the course, I developed academic projects using **C#, C++, Java, and Python**, including graphical applications and projects involving hardware and data acquisition.
 
 ### High School
 
 > **Colégio Termomecanica**  
 > **February 2018 — December 2020**
 
-Completed secondary education before pursuing a Bachelor's degree in Computer Engineering.
+I completed high school at Colégio Termomecanica in 2020.
 
 ---
 
@@ -272,7 +272,7 @@ Development covers the **launcher and mod manager**, runtime, **Harmony-based pa
 
 > **October 2026 — Present**
 
-A cross-platform visual planner built with **Flutter and Dart**, designed to organize tasks, events, appointments, and notes through an **interactive sticky-note-based interface**. It uses **SQLite** and **Drift** for local data persistence, with an **offline-first** approach.
+**Stick2Planner** is a cross-platform visual planner built with **Flutter and Dart**. It helps organize tasks, events, appointments, and notes through an interactive sticky-note-based interface. Data is stored locally using **SQLite** and **Drift**, allowing the app to work offline.
 
 The ecosystem also includes [Stick2Server](https://github.com/MikeMequis1/stick2server), a companion service developed in Dart to enable **data synchronization** between devices.
 
