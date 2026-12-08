@@ -1,0 +1,2 @@
+# Generated DocFX artifact; keep the exact bytes so the manifest artifactHash stays reproducible.
+docs/asher-api/** -text

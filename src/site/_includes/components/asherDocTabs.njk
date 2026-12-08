@@ -1,0 +1,14 @@
+{% if page.url == "/asher/"
+   or page.url == "/asher/project-overview/"
+   or page.url == "/asher/architecture/"
+   or page.url == "/asher/manager-app/"
+   or page.url == "/asher/runtime-and-installation/"
+   or page.url == "/asher/build-and-distribution/"
+   or page.url == "/asher/status-and-roadmap/"
+   or page.url == "/asher/faq/"
+   or page.url == "/asher/releases/" %}
+<nav class="asher-doc-tabs" aria-label="Asher documentation">
+  <a href="/asher/"{% if page.url == "/asher/" %} aria-current="page"{% endif %}>Documentation</a>
+  <a href="/asher/api/">API</a>
+</nav>
+{% endif %}

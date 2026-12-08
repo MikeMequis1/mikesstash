@@ -888,6 +888,8 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/site/styles/fonts");
   eleventyConfig.addPassthroughCopy("src/site/styles/_theme.*.css");
   eleventyConfig.addPassthroughCopy({ "src/site/logo.*": "/" });
+  // Generated DocFX API reference; kept outside src/site so Eleventy does not process it.
+  eleventyConfig.addPassthroughCopy({ "docs/asher-api": "asher/api" });
   eleventyConfig.on("eleventy.before", async () => {
     await normalizeFavicon(FAVICON_SOURCE, FAVICON_NORMALIZED);
     faviconsHtmlPromise = null;
