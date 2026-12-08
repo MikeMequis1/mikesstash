@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "product": "Asher",
   "productVersion": "2.1.0",
-  "sourceCommit": "5f14c24463c75f40cc84bea1875ec613fce11a1c",
-  "sourceBranch": "asher-docfx-spike",
+  "sourceCommit": "8dec939e6bc9b69a1a4cd593e673fb0427c5b51d",
+  "sourceBranch": "develop",
   "sourceTreeDirty": false,
-  "generatedAtUtc": "2026-12-07T19:53:39Z",
+  "generatedAtUtc": "2026-12-08T19:00:00Z",
   "toolkitVersion": "8.2.1",
   "docfxVersion": "2.82.0",
   "projects": [
@@ -19,6 +19,6 @@
       "path": "Asher.SDK/bin/x86/Release/Asher.SDK.dll"
     }
   ],
-  "artifactHash": "f55fbae33108c2e54bbe2ee902522430f3563c66340c04684a7af995fc3b634f",
+  "artifactHash": "718d6586294ba48a4d372006b6e858af384b05e33f6f5780cc3bb61d0694962c",
   "generatorCommand": "dotnet run --project build/_build.csproj -- GenerateApiReference"
 }
